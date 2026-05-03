@@ -1,0 +1,7 @@
+pandas
+numpy
+scipy
+pydantic
+uvicorn
+fastapi
+streamlit
